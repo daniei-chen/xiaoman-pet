@@ -1,0 +1,50 @@
+{
+  "title": "小满今天也很忙",
+  "download": "xiaoman-stickers-vol2.zip",
+  "columns": 5,
+  "originalArtMotion": true,
+  "staticStickers": [],
+  "animations": [
+    {
+      "key": "01-morning", "label": "早呀！", "file": "01-早呀.gif", "ink": "#784b32", "paper": "#f2e6d2",
+      "strip": true, "order": [0, 1, 2, 3, 2, 1], "hold": [310, 150, 190, 200, 170, 150], "poster": 2
+    },
+    {
+      "key": "02-thanks", "label": "谢谢你", "file": "02-谢谢你.gif", "ink": "#88465d", "paper": "#f3e3e7",
+      "strip": true, "order": [0, 1, 2, 3, 1], "hold": [280, 160, 270, 280, 150], "poster": 1
+    },
+    {
+      "key": "03-what", "label": "啊？", "file": "03-啊.gif", "ink": "#3d5976", "paper": "#dfeaf3",
+      "strip": true, "hold": [390, 140, 340, 220], "poster": 2
+    },
+    {
+      "key": "04-earmuffs", "label": "我不听", "file": "04-我不听.gif", "ink": "#545177", "paper": "#eae5f1",
+      "strip": true, "order": [0, 1, 0, 2, 3], "hold": [210, 190, 130, 190, 250], "poster": 1
+    },
+    {
+      "key": "05-laugh", "label": "哈哈哈", "file": "05-哈哈哈.gif", "ink": "#914d3b", "paper": "#f8e8da",
+      "strip": true, "order": [0, 1, 2, 3, 1, 2, 3], "hold": [180, 120, 130, 170, 110, 130, 180], "poster": 2
+    },
+    {
+      "key": "06-dinner", "label": "干饭啦", "file": "06-干饭啦.gif", "ink": "#756036", "paper": "#f2ebd8",
+      "strip": true, "hold": [280, 170, 390, 300], "poster": 2
+    },
+    {
+      "key": "07-coming", "label": "我来啦", "file": "07-我来啦.gif", "ink": "#2c5b68", "paper": "#dcebf0",
+      "row": 1, "hold": [110, 110, 110, 110, 110, 110, 110, 250], "poster": 5,
+      "slide": [-55, -38, -23, -8, 8, 24, 40, 55]
+    },
+    {
+      "key": "08-please", "label": "拜托啦", "file": "08-拜托啦.gif", "ink": "#7e4b60", "paper": "#f3e3eb",
+      "row": 6, "hold": [220, 150, 190, 300, 350, 250], "poster": 3
+    },
+    {
+      "key": "09-sad", "label": "委屈巴巴", "file": "09-委屈巴巴.gif", "ink": "#425c79", "paper": "#e6e9f3",
+      "row": 5, "hold": [200, 170, 170, 250, 360, 220, 180, 230], "poster": 4
+    },
+    {
+      "key": "10-cheer", "label": "加油！", "file": "10-加油.gif", "ink": "#5c6d43", "paper": "#e6ebda",
+      "row": 4, "hold": [150, 130, 210, 150, 290], "poster": 2
+    }
+  ]
+}
